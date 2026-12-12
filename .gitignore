@@ -1,0 +1,5 @@
+db.properties
+build/
+evidence/
+*.class
+*.zip

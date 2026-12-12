@@ -1,0 +1,5 @@
+# Copy to db.properties. Never submit a real password.
+# Windows GUI via SSH tunnel: use the local forwarded port, e.g. 55432.
+url=jdbc:postgresql://localhost:55432/cguti127_soccer_db
+user=cguti127
+password=
